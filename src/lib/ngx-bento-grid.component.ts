@@ -1,4 +1,4 @@
-import { Component, ContentChildren, Input, QueryList } from '@angular/core';
+import { Component, ContentChildren, Input, QueryList, ChangeDetectionStrategy } from '@angular/core';
 import { NgStyle, NgTemplateOutlet } from "@angular/common";
 import { NgxBentoItemComponent } from "./ngx-bento-item.component";
 
@@ -10,6 +10,7 @@ import { NgxBentoItemComponent } from "./ngx-bento-item.component";
     NgStyle
   ],
   templateUrl: "./ngx-bento-grid.component.html",
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: "./ngx-bento-grid.component.scss",
 })
 export class NgxBentoGridComponent {
